@@ -1,0 +1,9 @@
+*.o
+*.a
+*.so
+*.exe
+**/app
+**/server
+**/client
+*.copy
+capture-*.txt
